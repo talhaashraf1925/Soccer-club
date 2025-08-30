@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Soccerr Club</title>
+    <!-- Bs5 cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <!-- Custom css link -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Bs5 icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <!-- Jquery link -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- Swiper bundle link  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-white overflow-y-auto overflow-x-hidden">
+    <div class="main">
+        <!-- Header section  -->
+        <header class="w-100">
+            <!-- Navbar start -->
+            <nav class="navbar fixed-top">
+                <div class="container-fluid py-1 w-100">
+                    <button class="navbar-toggler d-flex d-lg-none border-0 p-0 fs-5" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list text-white fs-4"></i>
+                    </button>
+                    <a class="navbar-brand" href="#"><img src="/assets/images/asset 0.png" alt="" class="img-fluid"
+                            width="140" /></a>
+                    <ul class="mb-2 mb-lg-0 d-flex align-items-center flex-row gap-4 d-none d-lg-flex list-unstyled">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop <i class="bi bi-chevron-down"></i> </a>
+                            <ul class="dropdown-menu position-absolute rounded-0 p-3 border-0 shadow-sm">
+                                <div class="d-flex align-items-center">
+                                    <div>
+                                        <li>
+                                            <h5 class="dropdown-header fw-semibold text-black">Shop</h5>
+                                        </li>
+                                        <li><a href="product.html" class="dropdown-item">Products </a></li>
+                                        <li><a href="collection.html" class="dropdown-item">Collections </a></li>
+                                        <li><a href="product-detail.html" class="dropdown-item">Product Detail </a></li>
+                                        <li><a href="cart.html" class="dropdown-item">Cart</a></li>
+                                        <li><a href="wishlist.html" class="dropdown-item">Wishlist </a></li>
+                                    </div>
+                                    <div class="d-flex gap-2 ms-3 ">
+                                        <div class="card dropdown-card ">
+                                            <div class="card-body text-center">
+                                                <img src="/assets/images/navbar/asset 2.jpeg" alt=""
+                                                    class="img-fluid" />
+                                                <a href="featured.html" class="text-decoration-none text-white"> <button
+                                                        class="border-0 text-white rounded fw-semibold bg-black px-4 py-2 btn-dark small mt-2">Feautured</button></a>
+                                            </div>
+                                        </div>
+                                        <div class="card dropdown-card ">
+                                            <div class="card-body text-center">
+                                                <img src="/assets/images/navbar/asset 3.jpeg" alt=""
+                                                    class="img-fluid" />
+                                                <a href="featured.html" class="text-decoration-none text-white"> <button
+                                                        class="border-0 text-white rounded fw-semibold bg-black px-4 py-2 btn-dark small mt-2">New
+                                                        Arrival</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Blog <i class="bi bi-chevron-down"></i> </a>
+                            <ul class="dropdown-menu position-absolute rounded-0 p-3 border-0 shadow-sm">
+                                <!-- <li><h5 class="dropdown-header fw-semibold text-black">Blog</h5></li> -->
+                                <li><a href="blog-list.html" class="dropdown-item">Blogs list </a></li>
+                                <li><a href="blog-detail.html" class="dropdown-item">Blog Detail</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Pages <i class="bi bi-chevron-down"></i> </a>
+                            <ul class="dropdown-menu position-absolute rounded-0 p-3 border-0 shadow-sm">
+                                <li><a href="about.html" class="dropdown-item">About Us </a></li>
+                                <li><a href="contact.html" class="dropdown-item">Contact Us </a></li>
+                                <li><a href="our-team.html" class="dropdown-item">Our Team </a></li>
+                                <li><a href="faq.html" class="dropdown-item">FAQ's </a></li>
+                                <li><a href="404.html" class="dropdown-item">Page 404 </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal"
+                            class="nav-link text-decoration-none fw-semibold d-flex align-items-center gap-1"> <i
+                                class="bi bi-person fw-bold fs-4"></i> Login </a>
+                        <div class="modal fade min-vh-100" id="loginModal">
+                            <div class="modal-dialog">
+                                <div class="modal-content py-2 px-3">
+                                    <!-- Modal Header -->
+                                    <div class="modal-header border-0">
+                                        <h5 class="modal-title"></h5>
+                                        <button type="button" class="btn-close shadow-none"
+                                            data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <ul class="nav nav-underline nav-fill gap-0" id="myTab" role="tablist">
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link active" id="home-tab" data-bs-toggle="tab"
+                                                    data-bs-target="#home-tab-pane" type="button" role="tab"
+                                                    aria-controls="home-tab-pane" aria-selected="true">Login</button>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" id="profile-tab" data-bs-toggle="tab"
+                                                    data-bs-target="#profile-tab-pane" type="button" role="tab"
+                                                    aria-controls="profile-tab-pane"
+                                                    aria-selected="false">Register</button>
+                                            </li>
+                                        </ul>
+                                        <div class="mt-3 mb-5">
+                                            <div class="tab-content" id="myTabContent">
+                                                <div class="tab-pane fade show active" id="home-tab-pane"
+                                                    role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+                                                    <form action="" method="POST" class="mx-1">
+                                                        <div class="mb-2">
+                                                            <label for="email1" class="form-label fw-semibold">Email
+                                                                Address</label>
+                                                            <input type="email"
+                                                                class="form-control rounded shadow-none py-2 px-3 fs-6"
+                                                                placeholder="Email Address" id="email1" required />
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <label for="password"
+                                                                class="form-label fw-semibold">Password</label>
+                                                            <input type="password"
+                                                                class="form-control rounded shadow-none py-2 px-3 fs-6"
+                                                                placeholder="Password" id="password" required />
+                                                            <span class="form-text"><a href="#"
+                                                                    class="link-dark text-decoration-none link-opacity-75-hover">Forgot
+                                                                    your
+                                                                    password?</a></span>
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <button type="submit"
+                                                                class="btn btn-dark w-100 shadow-none">Login</button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                                <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel"
+                                                    aria-labelledby="profile-tab" tabindex="0">
+                                                    <form action="" method="POST" class="mx-1">
+                                                        <div class="mb-2">
+                                                            <label for="fname" class="form-label fw-semibold">Full
+                                                                Name</label>
+                                                            <input type="text" class="form-control rounded shadow-none py-2 
+                              px-3 fs-6" placeholder="ex: John Doe" id="fname" required />
+                                                        </div>
+                                                        <div class="mb-2">
+                                                            <label for="email1" class="form-label fw-semibold">Email
+                                                                Address</label>
+                                                            <input type="email"
+                                                                class="form-control rounded shadow-none py-2 px-3 fs-6"
+                                                                placeholder="Email Address" id="email1" required />
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <label for="password"
+                                                                class="form-label fw-semibold">Password</label>
+                                                            <input type="password"
+                                                                class="form-control rounded shadow-none py-2 px-3 fs-6"
+                                                                placeholder="Password" id="password" required />
+                                                            <!-- <span class="form-text"><a href="#" class="link-dark text-decoration-none link-opacity-75-hover">Forgot your password?</a></span> -->
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <label for="cpassword"
+                                                                class="form-label fw-semibold">Confirm Password</label>
+                                                            <input type="password"
+                                                                class="form-control rounded shadow-none py-2 px-3 fs-6"
+                                                                placeholder="Password must match above" id="cpassword"
+                                                                required />
+                                                            <!-- <span class="form-text"><a href="#" class="link-dark text-decoration-none link-opacity-75-hover">Forgot your password?</a></span> -->
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <button type="submit"
+                                                                class="btn btn-dark w-100 shadow-none">Register</button>
+                                                        </div>
+                                                    </form>
+                                                    <div class="text-center" role="presentation">
+                                                        Already have an account?
+                                                        <a class="link-danger" href="#" data-bs-toggle="modal"
+                                                            data-bs-target="signinModal">Login
+                                                            Here</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="small d-block text-center">New user discount applies only to full
+                                            price items. <br />By
+                                            providing your email address, you agree to our <br />
+                                            <a href="#" class="link-danger">Privacy Policy</a> and
+                                            <a href="" class="link-danger">Terms of Service.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <script>
+                            $("#loginModal").appendTo("body");
+                        </script>
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#searchModal"
+                            class="d-none d-lg-flex link-light text-decoration-none fw-semibold d-flex align-items-center gap-1"><i
+                                class="bi bi-search fw-bold fs-4"></i></a>
+                        <!-- Search modal  -->
+                        <div class="modal fade" id="searchModal">
+                            <div class="modal-dialog modal-fullscreen modal-dialog-centered">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <button type="button" class="btn-close shadow-none me-2" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body text-center py-5">
+                                        <h4>What are you looking for?</h4>
+                                        <div class="col-8 mx-auto">
+                                            <div class="input-group">
+                                                <input type="text"
+                                                    class="form-control rounded-0 shadow-none py-2 px-3 fs-6"
+                                                    placeholder="Search for products" aria-label="Search for products"
+                                                    aria-describedby="basic-addon2" />
+                                                <button class="btn btn-primary shadow-none"
+                                                    type="button">Search</button>
+                                            </div>
+                                            <p class="text-center">Popular searches: Lorem ipsum dolor sit.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <script>
+                            $("#searchModal").appendTo("body");
+                        </script>
+                        <!-- Search modal ends -->
+                        <a href="#WishlistOffcanvas" data-bs-toggle="offcanvas" role="button"
+                            aria-controls="WishlistOffcanvas" aria-labelledby="WishlistOffcanvasLabel"
+                            class="nav-link d-none d-lg-flex text-decoration-none fw-semibold align-items-center gap-1"><i
+                                class="bi bi-heart fw-bold fs-4"></i></a>
+                        <!-- Wishlist offcanvas -->
+                        <div class="offcanvas offcanvas-start" tabindex="-1" id="WishlistOffcanvas"
+                            aria-labelledby="WishlistOffcanvasLabel">
+                            <div class="offcanvas-header bg-body-tertiary align-items-center">
+                                <h5 class="offcanvas-title small my-0" id="WishlistOffcanvasLabel">Wishlist</h5>
+                                <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="offcanvas-body bg-white min-vh-100">
+                                <div class="container my-5">
+                                    <div class="empty-card text-center">
+                                        <img src="assets/images/asset 71.svg" alt="" class="img-fluid" />
+                                        <h5 class="fw-semibold my-3">Your wishlist is empty!</h5>
+                                        <p class="text-muted">No items have been added to your wishlist.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Wishlist offcanvas end -->
+                        <a data-bs-toggle="offcanvas" href="#offcanvasCart" role="button"
+                            aria-controls="offcanvasExample" class="link-light text-decoration-none fw-semibold d-flex 
+          align-items-center gap-1"> <span>$0.00</span><i class="bi bi-cart fw-bold fs-4"></i> </a>
+                        <!-- Cart offcanvas -->
+                        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasCart"
+                            aria-labelledby="offcanvasCartLabel">
+                            <div class="offcanvas-header bg-body-tertiary align-items-center">
+                                <h5 class="offcanvas-title small my-0" id="offcanvasCartLabel">Shopping Cart</h5>
+                                <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="offcanvas-body bg-white min-vh-100">
+                                <div class="container my-5">
+                                    <div class="empty-card text-center">
+                                        <img src="assets/images/cartempty.svg" alt="" class="img-fluid" />
+                                        <h4 class="fw-semibold my-3">Your cart is empty</h4>
+                                        <!-- <p class="text-muted">Add items to it now.</p> -->
+                                        <a href="/" class="btn btn-primary fw-semibold">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Cart offcanvas -->
+                        <!-- Modal  -->
+                    </div>
+                    <!-- Offcanvas on sm and md screen  -->
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
+                        <div
+                            class="offcanvas-header justify-content-center m-0 bg-danger py-2 text-white align-items-center">
+                            <span class="fw-semibold text-uppercase">Close</span>
+                            <button type="button" class="m-0 p-0 border-0 bg-transparent text-white fs-4 outline-none"
+                                data-bs-dismiss="offcanvas" aria-label="Close">
+                                <i class="bi bi-x"></i>
+                            </button>
+                        </div>
+                        <div class="offcanvas-body min-vh-100 bg-white">
+                            <a href="" class="text-decoration-none">
+                                <h6 class="text-black text-center mt-3">What are you looking for?</h6>
+                                <form class="d-flex mt-3 text-center px-2" role="search">
+                                    <input class="form-control shadow-none rounded-pill" type="search"
+                                        placeholder="Search" aria-label="Search" />
+                                    <button class="btn" type="submit">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </form>
+                            </a>
+                            <ul class="px-3 list-unstyled mt-4 w-100 pe-5">
+                                <li>
+                                    <a href="/"
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2">
+                                        Home</a>
+                                </li>
+                                <li>
+                                    <a class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2"
+                                        data-bs-toggle="collapse" href="#collapseShop" role="button"
+                                        aria-expanded="true" aria-controls="collapseExample"> Shop <i
+                                            class="bi bi-chevron-down"></i></a>
+                                </li>
+                                <div class="collapse show" id="collapseShop">
+                                    <div class="card card-body mt-0 pt-2">
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <li>
+                                    <a class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2"
+                                        data-bs-toggle="collapse" href="#collapsePage" role="button"
+                                        aria-expanded="false" aria-controls="collapseExample"> Page <i
+                                            class="bi bi-chevron-down"></i></a>
+                                </li>
+                                <div class="collapse" id="collapsePage">
+                                    <div class="card card-body mt-0 pt-2">
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <li>
+                                    <a href="/"
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">
+                                        About
+                                        Us</a>
+                                </li>
+                                <li>
+                                    <a class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2"
+                                        data-bs-toggle="collapse" href="#collapseBlog" role="button"
+                                        aria-expanded="false" aria-controls="collapseExample"> Blog <i
+                                            class="bi bi-chevron-down"></i></a>
+                                </li>
+                                <div class="collapse" id="collapseBlog">
+                                    <div class="card card-body mt-0 pt-2">
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                            <li>
+                                                <a href=""
+                                                    class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">Products</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <li>
+                                    <a href=""
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">
+                                        Contact
+                                        Us</a>
+                                </li>
+                                <li>
+                                    <a data-bs-toggle="offcanvas" href="#offcanvasCart" role="button"
+                                        aria-controls="offcanvasExample"
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">
+                                        Wishlist
+                                        <span>(0)</span></a>
+                                </li>
+                                <li>
+                                    <a href=""
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2">
+                                        Compare
+                                        <span>(1)</span></a>
+                                </li>
+                                <li>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal"
+                                        class="nav-link-off text-decoration-none small border-bottom d-block pb-2 mt-2"><i
+                                            class="bi bi-person"></i> Login / Register</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Offcanvas on sm and md screen  -->
+                </div>
+            </nav>
+            <!-- Navbar end -->
+        </header>
+        <section class="product-page py-4">
+            <div class="text-white mt-5 text-center pt-5 ">
+                <h3 class="pt-5">News</h3>
+                <div class="d-flex gap-2  w-50 m-auto me-5 ">
+                    <a href="index.html" class="text-decoration-none text-white text-center">Home</a> /
+                    <a href="product.html" class="text-decoration-none text-white text-center">Blog</a>
+                    <a href="blog-list.html" class="text-decoration-none text-white text-center">News</a>
+                </div>
+
+            </div>
+        </section>
+        <section class="blog-list">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-3 mt-5">
+                        <div class="card p-3 border-0 mt-4">
+                            <form>
+                                <div class="input-group">
+                                    <input type="search"
+                                        class="form-control border-1 shadow-none outline-none py-2  rounded-1"
+                                        placeholder="Search blog" aria-label="Email" required>
+                                    <button class="btn" type="submit">Search</button>
+                                </div>
+                            </form>
+                            <h6 class=" fw-semibold mt-3">Categories</h6>
+                            <p>Please <b>create a link list </b>that contains links to all the blogs you wish to Sidebar
+                                Blog on this page. The title of that link list must be <b>Blog Category</b>. If you want
+                                your collections to be listed alphabetically, reorder them alphabetically on your
+                                <b>Navigation page</b></p>
+                            <h6 class=" fw-semibold mt-3">Recent Posts</h6>
+                            <div class="row">
+                                <div class="col-lg-5 col-md-12 col-sm-4 col-4 mt-4 ">
+                                    <div style="overflow: hidden; border-radius: 8px;">
+                                        <img src="assets/images/asset 26.jpeg" class="img-fluid " alt="">
+                                    </div>
+                                </div>
+                                <div class="col-lg-7 col-md-12 col-sm-8 col-8 mt-3  ">
+                                    <span class="text-muted">Oct 29 2024</span>
+                                    <p class="mt-1">
+                                        Unveiling Soccer's Hidden Gems: Exploring .</p>
+                                </div>
+                                <div class="col-lg-5 col-md-12 col-sm-4 col-4 mt-4 ">
+                                    <div style="overflow: hidden; border-radius: 8px;">
+                                        <img src="assets/images/asset 27.jpeg" class="img-fluid " alt="">
+                                    </div>
+                                </div>
+                                <div class="col-lg-7 col-md-12 col-sm-8 col-8  mt-3 ">
+                                    <span class="text-muted">Oct 29 2024</span>
+                                    <p class="mt-1">
+                                        Unveiling Soccer's Hidden Gems: Exploring .</p>
+                                </div>
+                                <div class="col-lg-5 col-md-12 col-sm-4 col-4 mt-4 ">
+                                    <div style="overflow: hidden; border-radius: 8px;">
+                                        <img src="assets/images/asset 28.jpeg" class="img-fluid " alt="">
+                                    </div>
+                                </div>
+                                <div class="col-lg-7 col-md-12 col-sm-8 col-8  mt-3">
+                                    <span class="text-muted">Oct 29 2024</span>
+                                    <p class="mt-1">
+                                        Unveiling Soccer's Hidden Gems: Exploring .</p>
+                                </div>
+                                <div class="col-lg-5 col-md-12 col-sm-4 col-4 mt-4 ">
+                                    <div style="overflow: hidden; border-radius: 8px;">
+                                        <img src="assets/images/asset 29.jpeg" class="img-fluid " alt="">
+                                    </div>
+                                </div>
+                                <div class="col-lg-7 col-md-12 col-sm-8 col-8 mt-3 ">
+                                    <span class="text-muted">Oct 29 2024</span>
+                                    <p class="mt-1">
+                                        Unveiling Soccer's Hidden Gems: Exploring .</p>
+                                </div>
+                            </div>
+                            <h6 class=" fw-semibold mt-3">Tag Clouds</h6>
+                            <div class="clouds mt-3 flex-row ">
+                                <a href=""class=" text-decoration-none "><button class="btn btn-sm border-1 border-dark">Football</button></a>
+                                <a href=""class=" text-decoration-none "><button class="btn btn-sm border-1 border-dark">Cricket</button></a>
+                                <a href=""class=" text-decoration-none "><button class="btn btn-sm border-1 border-dark">Kit</button></a>
+                                <a href=""class=" text-decoration-none "><button class="btn btn-sm border-1 border-dark">Soccer</button></a>
+                                <a href=""class=" text-decoration-none "><button class="btn btn-sm border-1 border-dark mt-2">Sports</button></a>
+                            </div>
+                            <div style="overflow: hidden; border-radius: 8px;" class="mt-5">
+                                <img src="assets/images/asset 31.jpeg" class="img-fluid  " alt="">
+                            </div>
+                            <div style="overflow: hidden; border-radius: 8px;" class="mt-3">
+                                <img src="assets/images/asset 32.jpeg" class="img-fluid  " alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-9 col-sm-9 ">
+                        <div class="row">
+                            <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-5">
+                                <div class="blog-date">
+                                  <span class="month px-2 py-1 rounded-1">Oct 29 2024</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 31.jpeg" class="img-fluid" alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Soccer Undergoes Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-6 col-12 mt-5">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1 p-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 32.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Breaking Boundaries: <br> Soccer's Impact on</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-5">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 33.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Navigating hours Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 32.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Soccer Undergoes Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 33.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Breaking Boundaries: <br> Soccer's Impact on</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 34.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Navigating hours Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 26.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Soccer Undergoes Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 27.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Breaking Boundaries: <br> Soccer's Impact on</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="col-lg-4  col-md-6 col-sm-12 col-12 mt-2">
+                                <div class="blog-date">
+                                    <span class="month px-2 py-1 rounded-1">New</span>
+                                </div>
+                                <div class="card border-0  rounded-4 py-2 text-center p-1">
+                                  <div style="overflow: hidden; border-radius: 8px;">
+                                    <img src="assets/images/asset 28.jpeg" class="img-fluid " alt="">
+                                </div>
+                                  <div class="blog-content py-3">
+                                    <h5 class="fw-bold ">Navigating hours Tale's: <br> Triumph Against Odds</h5>
+                                    <p>Soccer, known as the beautiful <br> game, has produced countless <br>legends whose influnce...</p>
+                                    <button class="btn rounded-1 fw-bold ">Read More<i class="fa-solid fa-arrow-right  ms-2"></i></button>
+                                  </div>
+                                </div>
+                              </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- subscribe section -->
+        <section class="subscribe mt-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7 mt-5">
+                        <div class="subscribe-content  text-white mt-5 ">
+                            <h2 class="mt-5 ">SUBSCRIBE TO OUR NEWSLETTER</h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mt-5">
+                        <form>
+                            <div class="input-group w-75 mt-5">
+                                <input type="email"
+                                    class="form-control border-1 shadow-none outline-none py-2 px-4 rounded-0"
+                                    placeholder="Enter your email" aria-label="Email" required>
+                                <button class="btn" type="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- footer section -->
+        <footer class="py-5">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-12">
+                        <img src="assets/images/asset 41.png" class="img-fluid">
+                        <p class="py-4 fw-semibold">Lorem ipsum dolor sit amet consectetur. Ornare amet enim vel varius
+                            purus consequat ultrices. Id mi viverra euismod risus viverra tortor cursus.</p>
+                        <h5 class="fw-bolder">Follow Us</h5>
+                        <div class="d-flex gap-2 social ">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-12 mt-3">
+                        <aside class="widget">
+                            <!-- Widget Title -->
+                            <h6 class="widget-title d-flex justify-content-between align-items-center"
+                                data-bs-toggle="collapse" data-bs-target="#quickLinksMenu" aria-expanded="true"
+                                aria-controls="quickLinksMenu">
+                                <span class="text-uppercase">Quick Links</span>
+                                <!-- Chevron icons visible only on extra-small screens -->
+                                <span class="icon_mobile d-sm-none">
+                                    <i class="bi bi-chevron-down"></i>
+                                    <i class="bi bi-chevron-up d-none"></i>
+                                </span>
+                            </h6>
+
+                            <!-- Menu List -->
+                            <div id="quickLinksMenu" class="collapse d-sm-block">
+                                <ul class="list-unstyled">
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Search</a></li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Privacy
+                                            Policy</a></li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Contact Us</a>
+                                    </li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">FAQ's</a></li>
+                                </ul>
+                            </div>
+                        </aside>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-12 mt-3">
+                        <aside class="widget">
+                            <!-- Widget Title -->
+                            <h6 class="widget-title d-flex justify-content-between align-items-center"
+                                data-bs-toggle="collapse" data-bs-target="#footerMenu" aria-expanded="true"
+                                aria-controls="footerMenu">
+                                <span class="text-uppercase">Information</span>
+                                <!-- Chevron icons visible only on extra-small screens -->
+                                <span class="icon_mobile d-sm-none">
+                                    <i class="bi bi-chevron-down"></i>
+                                    <i class="bi bi-chevron-up d-none"></i>
+                                </span>
+                            </h6>
+
+                            <!-- Menu List -->
+                            <div id="footerMenu" class="collapse d-sm-block">
+                                <ul class="list-unstyled">
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Home Page</a>
+                                    </li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">About Us</a>
+                                    </li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Shop</a></li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Blogs</a></li>
+                                    <li><a href="#" class="text-decoration-none d-block py-1 text-dark">Our Team</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </aside>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-12 mt-3">
+                        <aside class="widget">
+                            <h6 class="widget-title d-flex justify-content-between align-items-center"
+                                data-bs-toggle="collapse" data-bs-target="#contactMenu" aria-expanded="true"
+                                aria-controls="contactMenu">
+                                <span class="text-uppercase">Contact Us</span>
+                                <span class="icon_mobile d-sm-none">
+                                    <i class="bi bi-chevron-down"></i>
+                                    <i class="bi bi-chevron-up d-none"></i>
+                                </span>
+                            </h6>
+                            <div id="contactMenu" class="collapse d-sm-block">
+                                <ul class="list-unstyled">
+                                    <li class="mt-3 d-flex gap-2 align-items-center">
+                                        <img src="assets/images/asset 65.svg" alt="Phone Icon">
+                                        <a class="phone text-decoration-none fw-bold" href="tel:03356019915">
+                                            +001 123 456 789
+                                        </a>
+                                    </li>
+                                    <li class="mt-3 d-flex gap-2 align-items-center">
+                                        <img src="assets/images/asset 66.svg" alt="Email Icon" class="im">
+                                        <a class="email text-decoration-none fw-semibold"
+                                            href="mailto:uiparadox99@gmail.com">
+                                            info@gmail.com
+                                        </a>
+                                    </li>
+                                    <li class="mt-3 d-flex gap-2 align-items-center">
+                                        <img src="assets/images/asset 67.svg" alt="Store Icon">
+                                        <a href="#" class="text-decoration-none">
+                                            Store Open: 9am-7pm
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+
+    <script>
+        document.querySelectorAll('.widget-title').forEach((widget) => {
+            widget.addEventListener('click', function () {
+                const iconDown = this.querySelector('.bi-chevron-down');
+                const iconUp = this.querySelector('.bi-chevron-up');
+                iconDown.classList.toggle('d-none');
+                iconUp.classList.toggle('d-none');
+            });
+        });
+    </script>
+
+
+    <!-- ==== js dependencies start ==== -->
+    <!-- Swiper bundle link  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- jquery  -->
+    <script src="assets/js/jquery.min.js"></script>
+    <!-- gsap  -->
+    <script src="assets/js/gsap.min.js"></script>
+    <!-- gsap scroll trigger -->
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <!-- lenis  -->
+    <script src="assets/js/lenis.min.js"></script>
+    <!-- gsap split text -->
+    <script src="assets/js/SplitText.min.js"></script>
+    <!-- tilt js -->
+    <script src="assets/js/vanilla-tilt.js"></script>
+    <!-- scroll magic -->
+    <script src="assets/js/ScrollMagic.min.js"></script>
+    <!-- animation.gsap -->
+    <script src="assets/js/animation.gsap.min.js"></script>
+    <!-- gsap customization  -->
+    <script src="assets/js/gsap-customization.js"></script>
+    <!-- apex chart  -->
+    <script src="assets/js/apexcharts.js"></script>
+    <!-- swiper js -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!-- magnific popup  -->
+    <script src="assets/js/magnific-popup.js_1.1.0_jquery.magnific-popup.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- main js  -->
+    <script src="assets/js/main.js"></script>
+    <!-- Aos -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- first slider -->
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % 2;
+            showSlide(currentIndex);
+        }
+
+        setInterval(nextSlide, 3000);
+    </script>
+    <!-- testominal -->
+    <script>
+        var swiper2 = new Swiper(".testimonial-swipper .swiper", {
+            slidesPerView: 1,
+            spaceBetween: 10,
+            loop: true,
+            pagination: {
+                el: ".testimonial-swipper .swiper-pagination-bullets",
+                clickable: true,
+            },
+            autoplay: {
+                delay: 4000, // time in milliseconds between transitions
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    spaceBetween: 10,
+                },
+                480: {
+                    slidesPerView: 2,
+                    spaceBetween: 10,
+                },
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 10,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 10,
+                },
+                1200: {
+                    slidesPerView: 4,
+                    spaceBetween: 10,
+                },
+            },
+        });
+    </script>
+    <script>
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) { // Change '50' to adjust when the background color changes
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js"
+        integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="assets/js/main.js"></script>
+     
+</body>
+
+</html>
